@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+
+    char str[200];
+    char *ptr;
+    int words = 0;
+
+    printf("Enter a sentence:\n");
+    gets(str);
+
+    ptr = str;
+
+    while (*ptr != '\0') {
+
+        if (*ptr != ' ' && (*(ptr + 1) == ' ' || *(ptr + 1) == '\0'))
+            words++;
+
+        ptr++;
+    }
+
+    printf("Total Words = %d\n", words);
+
+    return 0;
+}
